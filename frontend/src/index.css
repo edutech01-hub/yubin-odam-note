@@ -1,0 +1,39 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg: #e8f5e9;
+  --bg-mid: #c8e6c9;
+  --green-main: #4caf50;
+  --green-dark: #388e3c;
+  --green-light: #a5d6a7;
+  --green-pale: #f1f8e9;
+  --white: #ffffff;
+  --text-dark: #1b5e20;
+  --text-mid: #2e7d32;
+  --text-light: #558b2f;
+  --shadow: 0 4px 20px rgba(76, 175, 80, 0.18);
+  --shadow-hover: 0 8px 28px rgba(76, 175, 80, 0.3);
+  --radius: 20px;
+  --radius-sm: 12px;
+}
+
+body {
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(circle at 10% 20%, rgba(165, 214, 167, 0.4) 0%, transparent 40%),
+    radial-gradient(circle at 90% 80%, rgba(200, 230, 201, 0.4) 0%, transparent 40%),
+    radial-gradient(circle at 50% 50%, rgba(241, 248, 233, 0.3) 0%, transparent 60%);
+  font-family: 'Noto Sans KR', -apple-system, sans-serif;
+  min-height: 100vh;
+  color: var(--text-dark);
+}
+
+/* 스크롤바 */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: var(--bg-mid); border-radius: 4px; }
+::-webkit-scrollbar-thumb { background: var(--green-light); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: var(--green-main); }

@@ -1,0 +1,101 @@
+.wrapper {
+  margin-bottom: 24px;
+}
+
+.label {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text-mid);
+  margin-bottom: 12px;
+}
+
+.dropzone {
+  border: 3px dashed var(--green-light);
+  border-radius: var(--radius);
+  background: var(--green-pale);
+  min-height: 160px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  overflow: hidden;
+  position: relative;
+}
+
+.dropzone:hover {
+  border-color: var(--green-main);
+  background: #f0fdf0;
+  transform: scale(1.005);
+}
+
+.dragging {
+  border-color: var(--green-dark);
+  background: #d0f0d0;
+  transform: scale(1.01);
+}
+
+.hasImage {
+  border-style: solid;
+  border-color: var(--green-main);
+  min-height: 200px;
+}
+
+.placeholder {
+  text-align: center;
+  padding: 30px;
+}
+
+.uploadIcon {
+  font-size: 3rem;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.uploadText {
+  font-size: 1rem;
+  color: var(--text-light);
+  font-weight: 500;
+  line-height: 1.6;
+  margin-bottom: 8px;
+}
+
+.uploadHint {
+  font-size: 0.82rem;
+  color: #90a890;
+}
+
+.previewWrap {
+  width: 100%;
+  position: relative;
+}
+
+.previewImg {
+  width: 100%;
+  max-height: 320px;
+  object-fit: contain;
+  display: block;
+}
+
+.changeHint {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(46, 125, 50, 0.75);
+  color: white;
+  text-align: center;
+  padding: 8px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.previewWrap:hover .changeHint {
+  opacity: 1;
+}
+
+.hiddenInput {
+  display: none;
+}
